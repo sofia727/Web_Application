@@ -7,13 +7,15 @@
         <script src="assets/js/jquery-3.7.1.min.js" type="text/javascript"></script>
         <script src="assets/js/bootstrap.bundle.min.js" type="text/javascript"></script>
         <link href="assets/css/bootstrap.min.css" rel="stylesheet" type="text/css"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="assets/css/estilos.css"/>
         <link rel="shortcut icon" href="assets/img/cursos.png" type="image/x-icon">
     </head>
     <body>
         <header>
             <div class="container">
-                <nav class="navbar navbar-expand-lg bg-success-subtle">
+                <nav class="navbar navbar-expand-lg navbar-dark">
                     <div class="container-fluid">
                         <a class="navbar-brand" href="index">
                             <img src="assets/img/cursos.png" alt="Bootstrap" width="80" height="55">

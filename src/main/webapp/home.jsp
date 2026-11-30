@@ -3,6 +3,48 @@
 <jsp:include page="header.jsp"/>
     <div class="container">
         <h1>Home</h1>
+        <div class="poster-grade">
+            <figure class="poster">
+                <img src="assets/img/posters/1582290.jpg" alt="Attack on Titan">
+                <figcaption><strong>Attack on Titan</strong><span>2013</span><em>&#9733;&#9733;&#9733;&#9733;&#9733;</em></figcaption>
+            </figure>
+            <figure class="poster">
+                <img src="assets/img/posters/4898.jpg" alt="Hora de Aventura">
+                <figcaption><strong>Hora de Aventura</strong><span>2010</span><em>&#9733;&#9733;&#9733;&#9733;&#189;</em></figcaption>
+            </figure>
+            <figure class="poster">
+                <img src="assets/img/posters/1576025.jpg" alt="Pok&eacute;mon">
+                <figcaption><strong>Pok&eacute;mon</strong><span>1997</span><em>&#9733;&#9733;&#9733;&#9733;</em></figcaption>
+            </figure>
+            <figure class="poster">
+                <img src="assets/img/posters/199224.jpg" alt="Avatar: A Lenda de Aang">
+                <figcaption><strong>Avatar: A Lenda de Aang</strong><span>2005</span><em>&#9733;&#9733;&#9733;&#9733;&#9733;</em></figcaption>
+            </figure>
+            <figure class="poster">
+                <img src="assets/img/posters/22200.jpg" alt="Steven Universo">
+                <figcaption><strong>Steven Universo</strong><span>2013</span><em>&#9733;&#9733;&#9733;&#9733;&#189;</em></figcaption>
+            </figure>
+            <figure class="poster">
+                <img src="assets/img/posters/6140.jpg" alt="Gravity Falls">
+                <figcaption><strong>Gravity Falls</strong><span>2012</span><em>&#9733;&#9733;&#9733;&#9733;&#9733;</em></figcaption>
+            </figure>
+            <figure class="poster">
+                <img src="assets/img/posters/9744.jpg" alt="Naruto">
+                <figcaption><strong>Naruto</strong><span>2002</span><em>&#9733;&#9733;&#9733;&#9733;</em></figcaption>
+            </figure>
+            <figure class="poster">
+                <img src="assets/img/posters/1543011.jpg" alt="One Piece">
+                <figcaption><strong>One Piece</strong><span>1999</span><em>&#9733;&#9733;&#9733;&#9733;&#189;</em></figcaption>
+            </figure>
+            <figure class="poster">
+                <img src="assets/img/posters/1249019.jpg" alt="Death Note">
+                <figcaption><strong>Death Note</strong><span>2006</span><em>&#9733;&#9733;&#9733;&#9733;&#189;</em></figcaption>
+            </figure>
+            <figure class="poster">
+                <img src="assets/img/posters/1140750.jpg" alt="Demon Slayer">
+                <figcaption><strong>Demon Slayer</strong><span>2019</span><em>&#9733;&#9733;&#9733;&#9733;</em></figcaption>
+            </figure>
+        </div>
         <p>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore 
             magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo 
